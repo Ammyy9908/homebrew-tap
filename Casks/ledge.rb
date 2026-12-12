@@ -14,7 +14,7 @@ cask "ledge" do
   
     # Keep this line only if Ledge updates itself (Sparkle or similar).
     auto_updates true
-    depends_on macos: ">= :sonoma"
+    depends_on macos: :sonoma
   
     app "Ledge.app"
   
