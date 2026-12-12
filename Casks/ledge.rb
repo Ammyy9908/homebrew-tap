@@ -1,6 +1,6 @@
 cask "ledge" do
-  version "0.1.0-beta.23"
-  sha256 "e704fcc78a038f239825c9a52fe37d32891e40fd0ca045bf3ab45736e8d05258"
+  version "0.1.0-beta.24"
+  sha256 "40a37dafb091dbd15dd277fe7d5b1d5e7a5239a622e696e2d30b20048e3a32a4"
 
   url "https://updates.tryledge.app/Ledge-#{version}.dmg"
   name "Ledge"
